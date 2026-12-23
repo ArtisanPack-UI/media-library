@@ -1,0 +1,5 @@
+# Design assets
+
+Exported design boards, linked from the issues in this repository. This branch holds images only: it shares no history with the code and is never merged.
+
+- `library-screen/`: Media Library 2.0, library screen and shared states (#123)
