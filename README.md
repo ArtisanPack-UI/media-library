@@ -9,3 +9,4 @@ Exported design boards, linked from the issues in this repository. This branch h
 - `bulk-jobs/`: Media Library 2.0, bulk jobs, import and export (#127)
 - `trash-health-folders/`: Media Library 2.0, trash, health report, and folder and tag management (#128)
 - `settings/`: Media Library 2.0, settings (#129)
+- `photo-editor/`: Media Library 2.1, photo editor (#130)
