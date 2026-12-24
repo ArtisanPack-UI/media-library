@@ -6,3 +6,4 @@ Exported design boards, linked from the issues in this repository. This branch h
 - `uploader-review-queue/`: Media Library 2.0, uploader and review queue (#124)
 - `item-detail/`: Media Library 2.0, item detail (#125)
 - `media-modal/`: Media Library 2.0, media modal and picker field (#126)
+- `bulk-jobs/`: Media Library 2.0, bulk jobs, import and export (#127)
