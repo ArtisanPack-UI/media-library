@@ -5,3 +5,4 @@ Exported design boards, linked from the issues in this repository. This branch h
 - `library-screen/`: Media Library 2.0, library screen and shared states (#123)
 - `uploader-review-queue/`: Media Library 2.0, uploader and review queue (#124)
 - `item-detail/`: Media Library 2.0, item detail (#125)
+- `media-modal/`: Media Library 2.0, media modal and picker field (#126)
