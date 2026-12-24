@@ -7,3 +7,4 @@ Exported design boards, linked from the issues in this repository. This branch h
 - `item-detail/`: Media Library 2.0, item detail (#125)
 - `media-modal/`: Media Library 2.0, media modal and picker field (#126)
 - `bulk-jobs/`: Media Library 2.0, bulk jobs, import and export (#127)
+- `trash-health-folders/`: Media Library 2.0, trash, health report, and folder and tag management (#128)
